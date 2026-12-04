@@ -1,25 +1,37 @@
 {
-  "generatedAt": "2026-12-02T17:10:56.667Z",
+  "generatedAt": "2026-12-04T10:54:01.666Z",
   "hk": {
     "source": "香港衞生防護中心新聞公報",
     "sourceUrl": "https://www.chp.gov.hk/tc/media/116/index.html",
     "items": [
       {
+        "title": "蚊傳疾病登革熱和基孔肯雅熱的最新情況",
+        "link": "https://www.chp.gov.hk/tc/media/116/110610.html",
+        "date": "2026/12/03",
+        "lang": "zh"
+      },
+      {
+        "title": "衞生防護中心調查一宗猴痘確診個案",
+        "link": "https://www.chp.gov.hk/tc/media/116/110609.html",
+        "date": "2026/12/03",
+        "lang": "zh"
+      },
+      {
+        "title": "一名早前公布的兒童流感嚴重個案患者病逝",
+        "link": "https://www.chp.gov.hk/tc/media/116/110607.html",
+        "date": "2026/12/02",
+        "lang": "zh"
+      },
+      {
+        "title": "衞生防護中心調查一宗猴痘輸入個案",
+        "link": "https://www.chp.gov.hk/tc/media/116/110606.html",
+        "date": "2026/12/02",
+        "lang": "zh"
+      },
+      {
         "title": "衞生防護中心調查一宗猴痘確診個案",
         "link": "https://www.chp.gov.hk/tc/media/116/110602.html",
         "date": "2026/11/30",
-        "lang": "zh"
-      },
-      {
-        "title": "衞生署公布退伍軍人病個案最新情況",
-        "link": "https://www.chp.gov.hk/tc/media/116/110598.html",
-        "date": "2026/11/29",
-        "lang": "zh"
-      },
-      {
-        "title": "蚊傳疾病登革熱和基孔肯雅熱的最新情況",
-        "link": "https://www.chp.gov.hk/tc/media/116/110596.html",
-        "date": "2026/11/26",
         "lang": "zh"
       },
       {
