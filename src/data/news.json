@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T10:54:01.666Z",
+  "generatedAt": "2026-12-06T02:55:00.144Z",
   "hk": {
     "source": "香港衞生防護中心新聞公報",
     "sourceUrl": "https://www.chp.gov.hk/tc/media/116/index.html",
@@ -46,6 +46,12 @@
     "source": "香港電台國際新聞・Outbreak News Today",
     "sourceUrl": "https://outbreaknewstoday.com",
     "items": [
+      {
+        "title": "盧寵茂：推進國際醫院評審認證　讓香港發揮醫療衞生國際化影響力",
+        "link": "https://news.rthk.hk/rthk/ch/component/k2/1880406-20261205.htm",
+        "date": "2026/12/05",
+        "lang": "zh"
+      },
       {
         "title": "WHO Declares Hantavirus Outbreak Over, Thanks Spain for ‘Incredible Solidarity’",
         "link": "https://outbreaknewstoday.com/who-declares-hantavirus-outbreak-over-thanks-spain-for-incredible-solidarity-720/?utm_source=rss&utm_medium=rss&utm_campaign=who-declares-hantavirus-outbreak-over-thanks-spain-for-incredible-solidarity",
