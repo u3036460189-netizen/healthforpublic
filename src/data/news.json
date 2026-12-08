@@ -1,9 +1,21 @@
 {
-  "generatedAt": "2026-12-06T02:55:00.144Z",
+  "generatedAt": "2026-12-08T07:22:33.078Z",
   "hk": {
     "source": "香港衞生防護中心新聞公報",
     "sourceUrl": "https://www.chp.gov.hk/tc/media/116/index.html",
     "items": [
+      {
+        "title": "衞生防護中心調查一宗產志賀毒素大腸桿菌感染散發個案",
+        "link": "https://www.chp.gov.hk/tc/media/116/110614.html",
+        "date": "2026/12/06",
+        "lang": "zh"
+      },
+      {
+        "title": "衞生署公布退伍軍人病個案最新情況",
+        "link": "https://www.chp.gov.hk/tc/media/116/110613.html",
+        "date": "2026/12/06",
+        "lang": "zh"
+      },
       {
         "title": "蚊傳疾病登革熱和基孔肯雅熱的最新情況",
         "link": "https://www.chp.gov.hk/tc/media/116/110610.html",
@@ -29,12 +41,6 @@
         "lang": "zh"
       },
       {
-        "title": "衞生防護中心調查一宗猴痘確診個案",
-        "link": "https://www.chp.gov.hk/tc/media/116/110602.html",
-        "date": "2026/11/30",
-        "lang": "zh"
-      },
-      {
         "title": "政府「寨卡病毒感染準備及應變計劃」下的戒備應變級別現正啟動",
         "link": "https://www.chp.gov.hk/tc/features/14854.html",
         "date": "2024/12/17",
@@ -46,12 +52,6 @@
     "source": "香港電台國際新聞・Outbreak News Today",
     "sourceUrl": "https://outbreaknewstoday.com",
     "items": [
-      {
-        "title": "盧寵茂：推進國際醫院評審認證　讓香港發揮醫療衞生國際化影響力",
-        "link": "https://news.rthk.hk/rthk/ch/component/k2/1880406-20261205.htm",
-        "date": "2026/12/05",
-        "lang": "zh"
-      },
       {
         "title": "WHO Declares Hantavirus Outbreak Over, Thanks Spain for ‘Incredible Solidarity’",
         "link": "https://outbreaknewstoday.com/who-declares-hantavirus-outbreak-over-thanks-spain-for-incredible-solidarity-720/?utm_source=rss&utm_medium=rss&utm_campaign=who-declares-hantavirus-outbreak-over-thanks-spain-for-incredible-solidarity",
