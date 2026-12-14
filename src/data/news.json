@@ -1,9 +1,15 @@
 {
-  "generatedAt": "2026-12-12T11:39:25.277Z",
+  "generatedAt": "2026-12-14T09:48:02.793Z",
   "hk": {
     "source": "香港衞生防護中心新聞公報",
     "sourceUrl": "https://www.chp.gov.hk/tc/media/116/index.html",
     "items": [
+      {
+        "title": "衞生署公布退伍軍人病個案最新情況",
+        "link": "https://www.chp.gov.hk/tc/media/116/110645.html",
+        "date": "2026/12/13",
+        "lang": "zh"
+      },
       {
         "title": "衞生防護中心調查一宗人類感染大鼠戊型肝炎個案（附圖）",
         "link": "https://www.chp.gov.hk/tc/media/116/110638.html",
