@@ -1,9 +1,27 @@
 {
-  "generatedAt": "2026-12-16T09:41:05.993Z",
+  "generatedAt": "2026-12-18T01:08:04.494Z",
   "hk": {
     "source": "香港衞生防護中心新聞公報",
     "sourceUrl": "https://www.chp.gov.hk/tc/media/116/index.html",
     "items": [
+      {
+        "title": "衞生署提醒市民歡度節日仍需防範傳染病",
+        "link": "https://www.chp.gov.hk/tc/media/116/110655.html",
+        "date": "2026/12/16",
+        "lang": "zh"
+      },
+      {
+        "title": "日前公布的兒童流感嚴重個案患者病逝",
+        "link": "https://www.chp.gov.hk/tc/media/116/110653.html",
+        "date": "2026/12/15",
+        "lang": "zh"
+      },
+      {
+        "title": "衞生防護中心調查猴痘確診個案",
+        "link": "https://www.chp.gov.hk/tc/media/116/110652.html",
+        "date": "2026/12/15",
+        "lang": "zh"
+      },
       {
         "title": "衞生防護中心調查兩宗懷疑因享用火鍋而一氧化碳中毒的個案",
         "link": "https://www.chp.gov.hk/tc/media/116/110651.html",
@@ -26,18 +44,6 @@
         "title": "衞生署公布退伍軍人病個案最新情況",
         "link": "https://www.chp.gov.hk/tc/media/116/110645.html",
         "date": "2026/12/13",
-        "lang": "zh"
-      },
-      {
-        "title": "衞生防護中心調查一宗人類感染大鼠戊型肝炎個案（附圖）",
-        "link": "https://www.chp.gov.hk/tc/media/116/110638.html",
-        "date": "2026/12/11",
-        "lang": "zh"
-      },
-      {
-        "title": "蚊傳疾病登革熱和基孔肯雅熱的最新情況",
-        "link": "https://www.chp.gov.hk/tc/media/116/110635.html",
-        "date": "2026/12/10",
         "lang": "zh"
       },
       {
