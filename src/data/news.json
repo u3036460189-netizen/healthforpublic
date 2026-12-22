@@ -1,9 +1,21 @@
 {
-  "generatedAt": "2026-12-20T00:20:32.425Z",
+  "generatedAt": "2026-12-22T02:58:09.960Z",
   "hk": {
     "source": "香港衞生防護中心新聞公報",
     "sourceUrl": "https://www.chp.gov.hk/tc/media/116/index.html",
     "items": [
+      {
+        "title": "衞生署公布退伍軍人病個案最新情況",
+        "link": "https://www.chp.gov.hk/tc/media/116/110664.html",
+        "date": "2026/12/20",
+        "lang": "zh"
+      },
+      {
+        "title": "衞生防護中心錄得一宗兒童感染流感嚴重個案",
+        "link": "https://www.chp.gov.hk/tc/media/116/110662.html",
+        "date": "2026/12/19",
+        "lang": "zh"
+      },
       {
         "title": "衞生防護中心調查猴痘確診個案",
         "link": "https://www.chp.gov.hk/tc/media/116/110660.html",
@@ -20,24 +32,6 @@
         "title": "衞生署提醒市民歡度節日仍需防範傳染病",
         "link": "https://www.chp.gov.hk/tc/media/116/110655.html",
         "date": "2026/12/16",
-        "lang": "zh"
-      },
-      {
-        "title": "日前公布的兒童流感嚴重個案患者病逝",
-        "link": "https://www.chp.gov.hk/tc/media/116/110653.html",
-        "date": "2026/12/15",
-        "lang": "zh"
-      },
-      {
-        "title": "衞生防護中心調查猴痘確診個案",
-        "link": "https://www.chp.gov.hk/tc/media/116/110652.html",
-        "date": "2026/12/15",
-        "lang": "zh"
-      },
-      {
-        "title": "衞生防護中心調查兩宗懷疑因享用火鍋而一氧化碳中毒的個案",
-        "link": "https://www.chp.gov.hk/tc/media/116/110651.html",
-        "date": "2026/12/15",
         "lang": "zh"
       },
       {
