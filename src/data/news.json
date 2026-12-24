@@ -1,9 +1,21 @@
 {
-  "generatedAt": "2026-12-22T02:58:09.960Z",
+  "generatedAt": "2026-12-24T02:08:54.402Z",
   "hk": {
     "source": "香港衞生防護中心新聞公報",
     "sourceUrl": "https://www.chp.gov.hk/tc/media/116/index.html",
     "items": [
+      {
+        "title": "流感活躍度持續攀升　市民應盡快接種疫苗　減低重症和死亡風險",
+        "link": "https://www.chp.gov.hk/tc/media/116/110670.html",
+        "date": "2026/12/22",
+        "lang": "zh"
+      },
+      {
+        "title": "衞生防護中心再錄得一宗兒童感染流感嚴重個案",
+        "link": "https://www.chp.gov.hk/tc/media/116/110668.html",
+        "date": "2026/12/21",
+        "lang": "zh"
+      },
       {
         "title": "衞生署公布退伍軍人病個案最新情況",
         "link": "https://www.chp.gov.hk/tc/media/116/110664.html",
@@ -23,18 +35,6 @@
         "lang": "zh"
       },
       {
-        "title": "蚊傳疾病登革熱和基孔肯雅熱的最新情況",
-        "link": "https://www.chp.gov.hk/tc/media/116/110659.html",
-        "date": "2026/12/17",
-        "lang": "zh"
-      },
-      {
-        "title": "衞生署提醒市民歡度節日仍需防範傳染病",
-        "link": "https://www.chp.gov.hk/tc/media/116/110655.html",
-        "date": "2026/12/16",
-        "lang": "zh"
-      },
-      {
         "title": "政府「寨卡病毒感染準備及應變計劃」下的戒備應變級別現正啟動",
         "link": "https://www.chp.gov.hk/tc/features/14854.html",
         "date": "2024/12/17",
@@ -46,6 +46,12 @@
     "source": "香港電台國際新聞・Outbreak News Today",
     "sourceUrl": "https://outbreaknewstoday.com",
     "items": [
+      {
+        "title": "肯尼亞宣布本輪伊波拉疫情結束　各邊境口岸續保持高度戒備",
+        "link": "https://news.rthk.hk/rthk/ch/component/k2/1882640-20261224.htm",
+        "date": "2026/12/23",
+        "lang": "zh"
+      },
       {
         "title": "WHO Declares Hantavirus Outbreak Over, Thanks Spain for ‘Incredible Solidarity’",
         "link": "https://outbreaknewstoday.com/who-declares-hantavirus-outbreak-over-thanks-spain-for-incredible-solidarity-720/?utm_source=rss&utm_medium=rss&utm_campaign=who-declares-hantavirus-outbreak-over-thanks-spain-for-incredible-solidarity",
