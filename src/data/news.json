@@ -1,9 +1,21 @@
 {
-  "generatedAt": "2026-12-24T02:08:54.402Z",
+  "generatedAt": "2026-12-26T01:58:05.742Z",
   "hk": {
     "source": "香港衞生防護中心新聞公報",
     "sourceUrl": "https://www.chp.gov.hk/tc/media/116/index.html",
     "items": [
+      {
+        "title": "衞生防護中心再錄得一宗兒童感染流感嚴重個案",
+        "link": "https://www.chp.gov.hk/tc/media/116/110677.html",
+        "date": "2026/12/24",
+        "lang": "zh"
+      },
+      {
+        "title": "衞生防護中心調查猴痘確診個案",
+        "link": "https://www.chp.gov.hk/tc/media/116/110675.html",
+        "date": "2026/12/23",
+        "lang": "zh"
+      },
       {
         "title": "流感活躍度持續攀升　市民應盡快接種疫苗　減低重症和死亡風險",
         "link": "https://www.chp.gov.hk/tc/media/116/110670.html",
@@ -14,24 +26,6 @@
         "title": "衞生防護中心再錄得一宗兒童感染流感嚴重個案",
         "link": "https://www.chp.gov.hk/tc/media/116/110668.html",
         "date": "2026/12/21",
-        "lang": "zh"
-      },
-      {
-        "title": "衞生署公布退伍軍人病個案最新情況",
-        "link": "https://www.chp.gov.hk/tc/media/116/110664.html",
-        "date": "2026/12/20",
-        "lang": "zh"
-      },
-      {
-        "title": "衞生防護中心錄得一宗兒童感染流感嚴重個案",
-        "link": "https://www.chp.gov.hk/tc/media/116/110662.html",
-        "date": "2026/12/19",
-        "lang": "zh"
-      },
-      {
-        "title": "衞生防護中心調查猴痘確診個案",
-        "link": "https://www.chp.gov.hk/tc/media/116/110660.html",
-        "date": "2026/12/17",
         "lang": "zh"
       },
       {
@@ -47,9 +41,9 @@
     "sourceUrl": "https://outbreaknewstoday.com",
     "items": [
       {
-        "title": "肯尼亞宣布本輪伊波拉疫情結束　各邊境口岸續保持高度戒備",
-        "link": "https://news.rthk.hk/rthk/ch/component/k2/1882640-20261224.htm",
-        "date": "2026/12/23",
+        "title": "阿根廷新增一宗漢坦病毒感染病例",
+        "link": "https://news.rthk.hk/rthk/ch/component/k2/1882827-20261225.htm",
+        "date": "2026/12/25",
         "lang": "zh"
       },
       {
